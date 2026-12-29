@@ -1,0 +1,23 @@
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite*
+*.db
+*.db-*
+
+# Local workspace metadata
+/.arama/
+/.Codex-type
+/AGENTS.md
+/CLAUDE.md
+/DURUM.md
+/PROJECT.md
+/PROJE-SORULARI.md
+/IS-LISTESI.md
